@@ -1,0 +1,18 @@
+project_id = "my-ai-assistant"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+
+[db]
+port = 54322
+major_version = 15
+
+[auth]
+enabled = true
+site_url = "http://localhost:5173"
+enable_signup = true
+
+[functions.gemini-proxy]
+verify_jwt = true

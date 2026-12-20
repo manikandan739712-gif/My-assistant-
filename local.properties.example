@@ -1,0 +1,9 @@
+# Android local configuration template
+# Copy to android/local.properties (gitignored). NEVER commit real keys or local paths.
+#
+# SECURITY: NEVER put GEMINI_API_KEY or SUPABASE_SERVICE_ROLE_KEY in Android.
+# All Gemini API calls must go through authenticated Supabase Edge Functions.
+
+sdk.dir=/path/to/your/Android/Sdk
+SUPABASE_URL=https://your-project-ref.supabase.co
+SUPABASE_ANON_KEY=your_supabase_anon_key_here
